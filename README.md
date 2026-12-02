@@ -30,19 +30,19 @@ FPGA에서는 MicroBlaze에 주변장치를 연결하고 C 드라이버로 보�
 
 ### 📌 Featured Projects
 
-- **[V-TRAX · INT8 CNN Accelerator SoC](https://github.com/ky0nq/V-TRAX-Vision-AI-SoC)** — Owned the AXI4-Lite control registers and CNN input datapath on a six-person team. Built a two-bank convolution-window cache and verified byte ordering, padding, and handshakes against a C reference model. Top Prize, On-Device AI System Semiconductor Design Competition.
-- **[SPI Master/Slave RTL & UVM Verification](https://github.com/fourevere/spi-uvm-verification)** — Designed 8-bit full-duplex SPI RTL for modes 0–3 and built separate UVM environments for the master and slave. Master regression recorded 235 passing cases, 19 expected aborts, and zero scoreboard failures. Scenario-by-mode cross coverage rose from 81.25% to 100%.
-- **[FPGA Security Camera with VGA Output](https://github.com/ky0nq/FPGA-OV7670-ISP-VGA)** — Designed the marker-pattern authentication and lockout FSM on a six-person team. Integrated UART control between two Basys 3 boards and contributed to UVM checks of the OV7670 camera and VGA paths. The authentication scoreboard passed all five tests.
-- **[MicroBlaze AXI4-Lite SoC](https://github.com/fourevere/axi4-lite-soc-design)** — Integrated GPIO, timer, UART, I2C, and SPI peripherals and wrote C drivers for board-level testing. The GPIO UVM regression passed all 215 tests and hit every bin across six coverpoints.
-- **[UART/FIFO SystemVerilog Verification](https://github.com/fourevere/uart-fifo-sv-verification)** — Built a class-based testbench for UART RX/TX, FIFO, and the ASCII decoder. Fixed an early TX sample in the monitor and verified 100 end-to-end loopback transactions with zero failures.
-- **[RV32I Single-Cycle CPU](https://github.com/fourevere/RV32I_instruction_types)** — Implemented the control unit and datapath for arithmetic, load/store, branch, and jump instructions. Used C and assembly test programs to trace and fix a sign-extension bug in the LH instruction.
-- **[Dual-Board STM32 Smart Door Lock](https://github.com/fourevere/stm32-dual-board-doorlock)** — Split keypad/RFID authentication and servo control from LCD and IR controls across two STM32F411 boards. Implemented the UART packet format, checksum, and receive FSM.
-- **[FPGA Sensor and Clock System](https://github.com/fourevere/uart_fifo_time_sensor)** — Implemented the DHT11 receive FSM and seven-segment display path on a two-person team. Gated UART transmission on measurement completion so the system sends the new reading.
-- **[UART/FIFO Loopback](https://github.com/fourevere/verilog/tree/main/20260429_uart_fifo)** — Implemented a 9,600-baud, 8N1 UART with RX/TX FIFO buffering. Checked frame timing in simulation and verified loopback with a PC serial terminal.
-- **[FPGA Stopwatch and Digital Clock](https://github.com/fourevere/Stopwatch_watch)** — Designed the stopwatch control FSM, 10 ms counter, lap register, and seven-segment display logic. Verified on Basys 3 that the live counter continued while the stored lap time was displayed.
-- **[AIB Skincare System · FACE BEAT](https://gwanggeun-portfolio.notion.site/AIB-4023a94ffca482d4a048014ee97f7571)** — Led a three-person team and built the facial-expression model and game. Deployed TensorRT FP16 inference on Jetson Orin Nano and integrated it with the Flask app. The classifier reached 98.98% accuracy on an internal test set of 883 images.
-- **[Go KarT · Image-Based Checkout Prototype](https://github.com/fourevere/go-kart)** — Led a seven-person team and built the Django backend. Converted YOLOv5 product detections into itemized receipts and linked orders and purchase history to user accounts in MySQL.
-- **[UVM Practices](https://github.com/fourevere/uvm-practices)** — Built SystemVerilog UVM examples for combinational and clocked adders and a 256 × 8 RAM. Implemented stimulus sequences, drivers, monitors, and scoreboards for arithmetic and memory checks.
+- **[V-TRAX · INT8 CNN Accelerator SoC](https://github.com/ky0nq/V-TRAX-Vision-AI-SoC)** — 6인 팀에서 AXI4-Lite 제어 레지스터와 CNN 입력 데이터패스, 2뱅크 윈도 캐시 설계. C 참조 모델로 바이트 순서·패딩·핸드셰이크 검증. 온디바이스 AI 시스템 반도체 설계 경진대회 최우수상.
+- **[SPI Master/Slave RTL & UVM Verification](https://github.com/fourevere/spi-uvm-verification)** — 8비트 전이중 SPI Mode 0~3 RTL 설계 및 Master·Slave UVM 환경 구성. Master 회귀 235건 통과, 예상 중단 19건, Scoreboard 실패 0건. 모드별 시나리오 교차 커버리지 81.25% → 100%.
+- **[FPGA Security Camera with VGA Output](https://github.com/ky0nq/FPGA-OV7670-ISP-VGA)** — 6인 팀에서 마커 패턴 인증·잠금 FSM 설계 및 Basys 3 두 대의 UART 제어 연동. OV7670 카메라·VGA 경로 UVM 검증에 참여했으며, 인증 Scoreboard 5건 통과.
+- **[MicroBlaze AXI4-Lite SoC](https://github.com/fourevere/axi4-lite-soc-design)** — GPIO·Timer·UART·I2C·SPI를 AXI4-Lite로 통합하고 C 드라이버로 보드 동작 검증. GPIO UVM 회귀 215건 통과, 6개 coverpoint의 모든 bin 충족.
+- **[UART/FIFO SystemVerilog Verification](https://github.com/fourevere/uart-fifo-sv-verification)** — UART RX/TX·FIFO·ASCII Decoder용 클래스 기반 테스트벤치 구현. TX Monitor의 샘플링 타이밍을 수정하고 통합 루프백 100건 통과.
+- **[RV32I Single-Cycle CPU](https://github.com/fourevere/RV32I_instruction_types)** — 산술·Load/Store·분기·Jump 명령의 제어 유닛과 데이터패스 구현. C·Assembly 실행 파형을 추적해 `LH` 명령의 부호 확장 오류 수정.
+- **[Dual-Board STM32 Smart Door Lock](https://github.com/fourevere/stm32-dual-board-doorlock)** — STM32F411 두 대에 키패드·RFID 인증 및 서보 제어와 LCD·IR 제어를 분담. 보드 간 UART 패킷, 체크섬, 수신 FSM 구현.
+- **[FPGA Sensor and Clock System](https://github.com/fourevere/uart_fifo_time_sensor)** — 2인 팀에서 DHT11 수신 FSM과 7세그먼트 표시 경로 담당. 센서 측정 완료 신호를 UART 송신 조건에 연결해 새 측정값 전송.
+- **[UART/FIFO Loopback](https://github.com/fourevere/verilog/tree/main/20260429_uart_fifo)** — 9,600 bps·8N1 UART 송수신기에 RX/TX FIFO 연결. 시뮬레이션으로 프레임 타이밍을 확인하고 PC 시리얼 터미널로 루프백 검증.
+- **[FPGA Stopwatch and Digital Clock](https://github.com/fourevere/Stopwatch_watch)** — 스톱워치 FSM, 10 ms 카운터, Lap 레지스터, 7세그먼트 표시 로직 설계. Lap 저장값 표시 중에도 실시간 카운터가 동작하는지 Basys 3에서 확인.
+- **[AIB Skincare System · FACE BEAT](https://gwanggeun-portfolio.notion.site/AIB-4023a94ffca482d4a048014ee97f7571)** — 3인 팀장으로 표정 분류 모델·게임 구현. Jetson Orin Nano에 TensorRT FP16 추론을 배포하고 Flask와 연동. 내부 테스트 이미지 883장 기준 분류 정확도 98.98%.
+- **[Go KarT · Image-Based Checkout Prototype](https://github.com/fourevere/go-kart)** — 7인 팀장 겸 Django 백엔드 담당. YOLOv5 상품 인식 결과를 품목별 전자 영수증으로 만들고, MySQL에서 회원별 주문·구매 내역과 연결.
+- **[UVM Practices](https://github.com/fourevere/uvm-practices)** — 조합·클록 기반 가산기와 256 × 8 RAM용 SystemVerilog UVM 예제 작성. Sequence·Driver·Monitor·Scoreboard로 가산 결과와 메모리 읽기·쓰기 검증.
 
 ### 🌐 Portfolio
 
