@@ -1,16 +1,32 @@
-# Gwanggeun Jeong
+# ‘잘 동작한다’는 마침표 앞에서 한 번 더 질문을 던지는 엔지니어, 정광근입니다.
 
 ### SoC Design Verification · RTL Design · FPGA
 
 ### 🔍 About Me
 
-I design RTL in Verilog and SystemVerilog, build UVM testbenches, and debug mismatches with scoreboards and waveforms. My projects include an INT8 CNN input datapath, a MicroBlaze SoC with five AXI4-Lite peripherals, and SPI and UART blocks tested in simulation and on FPGA boards.
+SystemVerilog와 UVM으로 RTL을 검증합니다. SPI에서는 전송 중단과 분주 경계 조건을 테스트했고, UART에서는 파형을 따라가며 테스트벤치가 데이터를 너무 일찍 읽는 문제를 찾아 수정했습니다.
+
+FPGA에서는 MicroBlaze에 주변장치를 연결하고 C 드라이버로 보드 동작을 확인했습니다. V-TRAX에서는 INT8 CNN 입력 경로를 설계하고 C 참조 모델로 연산부에 전달되는 데이터를 검증했습니다.
 
 ### 🛠️ Skills
 
-- **RTL & Verification** — Verilog, SystemVerilog, UVM, scoreboards, functional coverage, waveform debugging
-- **FPGA & Embedded** — Basys 3, Zybo Z7-20, MicroBlaze, STM32F411, AXI4-Lite, SPI, I2C, UART, Embedded C
-- **Tools** — Vivado, Vitis, Synopsys VCS, Verdi, Git, logic analyzer
+**RTL 설계·검증**
+
+- Verilog / SystemVerilog / UVM
+- Testbench / Scoreboard / Functional Coverage
+- RTL Simulation / Waveform Debugging
+
+**FPGA·SoC**
+
+- Basys 3 / Zybo Z7-20 / MicroBlaze
+- AXI4-Lite / SPI / I2C / UART
+- FSM / FIFO / Embedded C
+
+**도구**
+
+- Vivado / Vivado Simulator / Vitis
+- Synopsys VCS / Verdi
+- Git / GitHub / Logic Analyzer
 
 ### 📌 Featured Projects
 
@@ -30,4 +46,4 @@ I design RTL in Verilog and SystemVerilog, build UVM testbenches, and debug mism
 
 ### 🌐 Portfolio
 
-[Project reports, diagrams, and verification results](https://gwanggeun-portfolio.notion.site/4e83a94ffca4820e93f8810650cfa010)
+프로젝트별 담당 범위와 설계·검증 과정은 [Notion 포트폴리오](https://gwanggeun-portfolio.notion.site/4e83a94ffca4820e93f8810650cfa010)에서 확인할 수 있습니다.
