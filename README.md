@@ -36,8 +36,13 @@ FPGA에서는 MicroBlaze에 주변장치를 연결하고 C 드라이버로 보�
 - **[MicroBlaze 기반 AXI4-Lite SoC](https://github.com/fourevere/axi4-lite-soc-design)** — AXI4-Lite 주변장치와 C 드라이버를 통합해 FPGA 보드에서 확인했습니다. GPIO 회귀는 215건 통과, 실패 0건을 기록했고, 정의한 6개 coverpoint를 모두 충족했습니다.
 - **[UART·FIFO 자동 검증](https://github.com/fourevere/uart-fifo-sv-verification)** — 클래스 기반 테스트벤치에서 TX 샘플링 시점을 수정하고, 통합 루프백에서 송신값과 복원값을 비교해 100건 통과, 실패 0건을 확인했습니다.
 - **[RV32I Single-Cycle CPU](https://github.com/fourevere/RV32I_instruction_types)** — 단일 사이클 CPU를 설계하고 C·Assembly 실행 파형을 대조해 `LH` 명령어의 부호 확장 오류를 찾아 수정했습니다.
+- **[STM32 듀얼 보드 스마트 도어락](https://github.com/fourevere/stm32-dual-board-doorlock)** — STM32F411 두 보드에 인증·구동과 표시·관리 기능을 나누고, UART 프레임과 수신 FSM으로 연결했습니다.
+- **[UART·FIFO 기반 센서·시계 통합 시스템](https://github.com/fourevere/uart_fifo_time_sensor)** — 2인 팀에서 DHT11 수신 FSM과 FND 표시 경로를 맡고, 센서 측정 완료 뒤 UART로 결과가 전송되도록 연결했습니다.
+- **[UART·FIFO Loopback](https://github.com/fourevere/verilog/tree/main/20260429_uart_fifo)** — UART 9600 bps·8N1 송수신에 RX/TX FIFO를 연결하고, 시뮬레이션 파형과 PC 시리얼 터미널에서 동작을 확인했습니다.
+- **[FPGA 스톱워치·디지털 시계](https://github.com/fourevere/Stopwatch_watch)** — 스톱워치 제어 FSM과 시간 계수 데이터패스를 설계하고, Lap 저장값과 실시간 계수의 전환을 보드에서 검증했습니다.
+- **[AIB 맞춤형 스킨케어 시스템 · FACE BEAT](https://gwanggeun-portfolio.notion.site/AIB-4023a94ffca482d4a048014ee97f7571)** — 3인 팀을 이끌고 표정 분류 모델과 게임을 구현했습니다. Jetson Orin Nano에 TensorRT FP16 추론을 배포하고 Flask 서비스와 연결했습니다.
+- **[Go KarT · 창고형 매장 자동결제 시제품](https://github.com/fourevere/go-kart)** — 7인 팀의 조장으로 Django 백엔드를 맡아 상품 인식 결과를 전자 영수증으로 구성하고 회원별 구매 내역에 연결했습니다.
 - **[UVM Practices](https://github.com/fourevere/uvm-practices)** — Adder와 RAM을 대상으로 sequence, driver, monitor, scoreboard를 구성한 UVM 실습입니다.
-- **[UART FIFO Time Sensor](https://github.com/fourevere/uart_fifo_time_sensor)** — UART·FIFO, 시계·스톱워치, 거리·온습도 센서를 연동한 Basys 3 프로젝트입니다.
 
 ### 🌐 Portfolio
 
