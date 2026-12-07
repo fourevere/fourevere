@@ -1,12 +1,12 @@
-# ‘잘 동작한다’는 마침표 앞에서 한 번 더 질문을 던지는 엔지니어, 정광근입니다.
+<h2 align="center">‘잘 동작한다’는 마침표 앞에서<br>한 번 더 질문을 던지는 엔지니어, 정광근입니다.</h2>
 
-### SoC Design Verification · RTL Design · FPGA
+<p align="center">SoC Design Verification · RTL Design · FPGA</p>
 
 ### 🔍 About Me
 
 SystemVerilog와 UVM으로 RTL을 검증합니다. SPI에서는 전송 중단과 분주 경계 조건을 테스트했고, UART에서는 파형을 따라가며 테스트벤치가 데이터를 너무 일찍 읽는 문제를 찾아 수정했습니다.
 
-FPGA에서는 MicroBlaze에 주변장치를 연결하고 C 드라이버로 보드 동작을 확인했습니다. V-TRAX에서는 INT8 CNN 입력 경로를 설계하고 C 참조 모델로 연산부에 전달되는 데이터를 검증했습니다.
+FPGA에서는 MicroBlaze에 주변장치를 연결하고 C 드라이버로 보드 동작을 확인했습니다. V-TRAX에서는 INT8 CNN 입력 경로를 설계하고 C reference model로 연산부에 전달되는 데이터를 검증했습니다.
 
 ### 🛠️ Skills
 
@@ -30,7 +30,7 @@ FPGA에서는 MicroBlaze에 주변장치를 연결하고 C 드라이버로 보�
 
 ### 📌 Featured Projects
 
-- **[V-TRAX · INT8 CNN Accelerator SoC](https://github.com/ky0nq/V-TRAX-Vision-AI-SoC)** — AXI4-Lite 제어 레지스터와 CNN 입력 데이터패스, 2뱅크 윈도 캐시 설계. C 참조 모델로 바이트 순서·패딩·핸드셰이크 검증. 온디바이스 AI 시스템 반도체 설계 경진대회 최우수상.
+- **[V-TRAX · INT8 CNN Accelerator SoC](https://github.com/ky0nq/V-TRAX-Vision-AI-SoC)** — AXI4-Lite 제어 레지스터와 CNN 입력 데이터패스, 2뱅크 윈도 캐시 설계. C reference model로 바이트 순서·패딩·핸드셰이크 검증. 온디바이스 AI 시스템 반도체 설계 경진대회 최우수상.
 - **[SPI Master/Slave RTL & UVM Verification](https://github.com/fourevere/spi-uvm-verification)** — 8비트 전이중 SPI Mode 0~3 RTL과 Master·Slave UVM 테스트벤치 구현. 분주 경계·리셋·전송 중단을 검증해 Master 회귀 235건 통과, 예상 중단 19건, Scoreboard 실패 0건을 기록했고, 시나리오 × 모드 교차 커버리지를 81.25%에서 100%로 높임.
 - **[FPGA Security Camera with VGA Output](https://github.com/ky0nq/FPGA-OV7670-ISP-VGA)** — OV7670 카메라 영상의 원본·블러 전환과 마커 패턴 인증을 구현한 프로젝트. 인증·잠금 FSM과 보드 간 UART 제어 연동을 담당하고, 카메라·VGA 경로의 UVM 검증에 참여. 인증 Scoreboard 5건 통과.
 - **[MicroBlaze AXI4-Lite SoC](https://github.com/fourevere/axi4-lite-soc-design)** — GPIO·Timer·UART·I2C·SPI를 MicroBlaze에 AXI4-Lite로 연결하고, C 드라이버로 RFID 출결·초음파 거리 측정 등 5개 모드를 한 보드에서 구현. GPIO UVM 회귀 215건 통과. 정의한 6개 coverpoint의 모든 bin 충족.
