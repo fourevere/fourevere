@@ -40,7 +40,7 @@ FPGA에서는 MicroBlaze에 주변장치를 연결하고 C 드라이버로 보�
 - **[FPGA Sensor and Clock System](https://github.com/fourevere/uart_fifo_time_sensor)** — UART 명령으로 시계·스톱워치·HC-SR04 거리·DHT11 온습도 모드를 전환하는 Basys 3 시스템. DHT11 수신 FSM과 7세그먼트 표시를 맡고, 측정이 끝난 뒤 새 값이 UART로 전송되도록 제어.
 - **[UART/FIFO Loopback](https://github.com/fourevere/verilog/tree/main/20260429_uart_fifo)** — 9,600 bps·8N1 UART 송수신기에 RX/TX FIFO 연결. 시뮬레이션으로 프레임 타이밍을 확인하고 PC 시리얼 터미널로 루프백 검증.
 - **[FPGA Stopwatch and Digital Clock](https://github.com/fourevere/Stopwatch_watch)** — 스톱워치 FSM, 10 ms 카운터, Lap 레지스터, 7세그먼트 표시 로직 설계. Lap 저장값 표시 중에도 실시간 카운터가 동작하는지 Basys 3에서 확인.
-- **[AIB Skincare System · FACE BEAT](https://gwanggeun-portfolio.notion.site/AIB-4023a94ffca482d4a048014ee97f7571)** — 표정 분류 모델·게임 구현. Jetson Orin Nano에 TensorRT FP16 추론을 배포하고 Flask와 연동. 내부 테스트 이미지 883장 기준 분류 정확도 98.98%.
+- **[AIB Skincare System](https://github.com/fourevere/facebeat-ai-skincare-lab)** — 표정 분류 모델·게임 구현. Jetson Orin Nano에 TensorRT FP16 추론을 배포하고 Flask와 연동. 내부 테스트 이미지 883장 기준 분류 정확도 98.98%.
 - **[Go KarT · Image-Based Checkout Prototype](https://github.com/fourevere/go-kart)** — Django 백엔드 담당. YOLOv5 상품 인식 결과를 품목별 전자 영수증으로 만들고, MySQL에서 회원별 주문·구매 내역과 연결.
 - **[UVM Practices](https://github.com/fourevere/uvm-practices)** — 조합·클록 기반 가산기와 256 × 8 RAM용 SystemVerilog UVM 예제 작성. Sequence·Driver·Monitor·Scoreboard로 가산 결과와 메모리 읽기·쓰기 검증.
 
