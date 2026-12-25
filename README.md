@@ -73,6 +73,20 @@ SystemVerilog 기반 RISC-V 단일 사이클 CPU 설계. 명령어 해석부터 
 </details>
 
 <details>
+<summary><strong><a href="https://github.com/Fabless-Academy/FI-05-14_JGG#개발-배경">Telechips · Zonal Architecture</a></strong> — 끼어들기 감지·IVI 경고 연동</summary>
+
+차선 경계와 차량의 상대 위치로 끼어들기를 판정하고, 차량 검출이 일시적으로 끊길 때 우측 진입 경고가 누락되는 문제를 수정. 합성 좌표 시험에서 좌우 진입 20건 모두 경고 방향 일치, 차선 경계만 이동한 20건은 오경보 0건.
+
+</details>
+
+<details>
+<summary><strong><a href="https://github.com/Fabless-Academy/FI-05-14_JGG#시스템-구성과-역할-분담">NEXTCHIP · APACHE6</a></strong> — 전방 보행자의 주행 경로 진입 예측·위험 경고</summary>
+
+차량에 가려진 보행자의 위치를 최대 2초간 추정하고, 다시 보이면 관측 위치로 위험도를 재평가. APACHE6 전방 단독 시험에서 동일한 77프레임 영상을 TRICHIMERA와 YOLOv8s로 각각 8회씩 실행해 매회 경고 발생 확인.
+
+</details>
+
+<details>
 <summary><strong><a href="https://github.com/fourevere/stm32-dual-board-doorlock">STM32 Smart Door Lock</a></strong> — 듀얼 보드 인증·UART 제어</summary>
 
 STM32F411들을 활용하여 키패드·RFID 인증 및 서보 제어와 LCD·IR 제어를 구현. 보드 간 UART packet, checksum, 수신 FSM 구현.
