@@ -1,13 +1,5 @@
 <h1 align="center">‘잘 동작한다’는 마침표 앞에서<br>한 번 더 질문을 던지는 엔지니어, 정광근입니다.</h1>
 
-<p align="center">SoC Design Verification · RTL Design · FPGA</p>
-
-<p align="center">
-  <a href="https://gwanggeun-portfolio.notion.site/4e83a94ffca4820e93f8810650cfa010">소개 및 프로젝트 기록 (Notion)</a>
-</p>
-
----
-
 ### About Me
 
 Verilog와 SystemVerilog로 디지털 회로를 설계하고, UVM 테스트벤치와 FPGA 보드에서 동작을 확인합니다. 특히 리셋이나 전송 중단처럼 제어 신호가 바뀌는 시점에 데이터가 어떻게 처리되는지 파형으로 추적합니다.
@@ -168,3 +160,5 @@ STM32F411 보드 2대로 키패드·RFID 인증 및 서보 제어와 LCD·IR 제
 Django 백엔드 담당. YOLOv5 상품 인식 결과를 품목별 전자 영수증으로 만들고, MySQL에서 회원별 주문·구매 내역과 연결.
 
 </details>
+
+프로젝트에 대한 상세 설명은 [Notion](https://gwanggeun-portfolio.notion.site/4e83a94ffca4820e93f8810650cfa010)에서 확인하실 수 있습니다.
