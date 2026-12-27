@@ -18,29 +18,41 @@ V-TRAX에서는 CNN 가속기의 AXI4-Lite 제어 레지스터와 영상 입력 
 
 **RTL Design & Verification**
 
-- Verilog / SystemVerilog / UVM
-- Testbench / Scoreboard / Functional Coverage / Waveform Debugging
+- Verilog / SystemVerilog
+- UVM
+- Testbench / Scoreboard / Functional Coverage
+- Waveform Debugging
 
 **FPGA & SoC**
 
-- Basys 3 / Zybo Z7-20 / MicroBlaze
-- AXI4-Lite / FSM / FIFO
+- Basys 3 / Zybo Z7-20
+- MicroBlaze / AXI4-Lite
+- FSM / FIFO
 
 **Embedded Systems**
 
-- Embedded C / C++ / Linux
-- STM32F411 / TOPST AI-G / APACHE6
+- Embedded C / C++
+- Linux
+- STM32F411 / Arduino Mega 2560
+- Raspberry Pi / Jetson Orin Nano
+- TOPST AI-G / APACHE6
 - SPI / I2C / UART
 
 **AI & Software**
 
-- Python / PyTorch / TensorRT / OpenCV
-- Flask / Django / MySQL
+- Python
+- PyTorch / TensorRT
+- OpenCV
+- Flask / Django
+- MySQL
 
 **Tools & Platforms**
 
-- Vivado / Vivado Simulator / Vitis / Synopsys VCS / Verdi
-- Git / GitHub / Logic Analyzer
+- Vivado / Vivado Simulator
+- Vitis
+- Synopsys VCS / Verdi
+- Git / GitHub
+- Logic Analyzer
 
 ### Projects
 
