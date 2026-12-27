@@ -16,23 +16,13 @@ V-TRAX에서는 CNN 가속기의 AXI4-Lite 제어 레지스터와 영상 입력 
 
 ### Skills
 
-**RTL 설계·검증**
-
-- Verilog / SystemVerilog / UVM
-- Testbench / Scoreboard / Functional Coverage
-- RTL Simulation / Waveform Debugging
-
-**FPGA·SoC**
-
-- Basys 3 / Zybo Z7-20 / MicroBlaze
-- AXI4-Lite / SPI / I2C / UART
-- FSM / FIFO / Embedded C
-
-**도구**
-
-- Vivado / Vivado Simulator / Vitis
-- Synopsys VCS / Verdi
-- Git / GitHub / Logic Analyzer
+| 분야 | 주요 기술 및 도구 |
+| --- | --- |
+| **RTL Design & Verification** | Verilog, SystemVerilog, UVM, Testbench, Scoreboard, Functional Coverage, Waveform Debugging |
+| **FPGA & SoC** | Basys 3, Zybo Z7-20, MicroBlaze, AXI4-Lite, FSM, FIFO |
+| **Embedded Systems** | Embedded C, C++, Linux, STM32F411, TOPST AI-G, APACHE6, SPI, I2C, UART |
+| **AI & Software** | Python, PyTorch, TensorRT, OpenCV, Flask, Django, MySQL |
+| **Tools & Platforms** | Vivado, Vivado Simulator, Vitis, Synopsys VCS, Verdi, Git, GitHub, Logic Analyzer |
 
 ### Projects
 
@@ -42,13 +32,6 @@ V-TRAX에서는 CNN 가속기의 AXI4-Lite 제어 레지스터와 영상 입력 
 <summary><strong><a href="https://github.com/fourevere/spi-uvm-verification">SPI RTL &amp; UVM Verification</a></strong> — SPI Mode 0~3 설계·UVM 검증</summary>
 
 8비트 전이중 SPI Mode 0~3 RTL과 Master·Slave UVM 테스트벤치 구현. 분주 경계·리셋·전송 중단을 검증해 Master 회귀 235건 통과, 예상 중단 19건, Scoreboard 실패 0건을 기록했고, 시나리오 × 모드 교차 커버리지를 81.25%에서 100%로 높임.
-
-</details>
-
-<details>
-<summary><strong><a href="https://github.com/fourevere/axi4-lite-soc-design">MicroBlaze AXI4-Lite SoC</a></strong> — 주변장치 통합·GPIO UVM 검증</summary>
-
-GPIO·Timer·UART·I2C·SPI를 MicroBlaze에 AXI4-Lite로 연결하고, RFID·초음파 등 센서를 이용하여 5개 IP를 한 보드에서 구현. GPIO UVM 회귀 215건 통과. 정의한 6개 coverpoint의 모든 bin 충족.
 
 </details>
 
@@ -73,7 +56,7 @@ SystemVerilog 기반 RISC-V 단일 사이클 CPU 설계. 명령어 해석부터 
 
 </details>
 
-#### FPGA & Embedded Systems
+#### FPGA & SoC Design
 
 <details>
 <summary><strong><a href="https://github.com/ky0nq/V-TRAX-Vision-AI-SoC">V-TRAX · INT8 CNN SoC</a></strong> — CNN 입력 데이터패스 설계·검증</summary>
@@ -90,9 +73,9 @@ OV7670 카메라 영상의 원본·블러 전환과 마커 패턴 인증을 구�
 </details>
 
 <details>
-<summary><strong><a href="https://github.com/fourevere/stm32-dual-board-doorlock">STM32 Smart Door Lock</a></strong> — 듀얼 보드 인증·UART 제어</summary>
+<summary><strong><a href="https://github.com/fourevere/axi4-lite-soc-design">MicroBlaze AXI4-Lite SoC</a></strong> — 주변장치 통합·GPIO UVM 검증</summary>
 
-STM32F411 보드 2대로 키패드·RFID 인증 및 서보 제어와 LCD·IR 제어를 구현. 보드 간 UART packet, checksum, 수신 FSM 구현.
+GPIO·Timer·UART·I2C·SPI를 MicroBlaze에 AXI4-Lite로 연결하고, RFID·초음파 등 센서를 이용하여 5개 IP를 한 보드에서 구현. GPIO UVM 회귀 215건 통과. 정의한 6개 coverpoint의 모든 bin 충족.
 
 </details>
 
@@ -117,7 +100,7 @@ UART 명령으로 시계·스톱워치·HC-SR04 거리·DHT11 온습도 모드�
 
 </details>
 
-#### AI Vision & Applications
+#### Embedded Systems
 
 <details>
 <summary><strong><a href="https://github.com/Fabless-Academy/FI-05-14_JGG#개발-배경">Telechips · Zonal Architecture</a></strong> — 끼어들기 감지·IVI 경고 연동</summary>
@@ -132,6 +115,15 @@ UART 명령으로 시계·스톱워치·HC-SR04 거리·DHT11 온습도 모드�
 차량에 가려진 보행자의 위치를 최대 2초간 추정하고, 다시 보이면 관측 위치로 위험도를 재평가. APACHE6 전방 단독 시험에서 동일한 77프레임 영상을 TRICHIMERA와 YOLOv8s로 각각 8회씩 실행해 매회 경고 발생 확인.
 
 </details>
+
+<details>
+<summary><strong><a href="https://github.com/fourevere/stm32-dual-board-doorlock">STM32 Smart Door Lock</a></strong> — 듀얼 보드 인증·UART 제어</summary>
+
+STM32F411 보드 2대로 키패드·RFID 인증 및 서보 제어와 LCD·IR 제어를 구현. 보드 간 UART packet, checksum, 수신 FSM 구현.
+
+</details>
+
+#### AI & Software
 
 <details>
 <summary><strong><a href="https://github.com/fourevere/facebeat-ai-skincare-lab">AIB Skincare System</a></strong> — 표정 모델·TensorRT FP16 배포</summary>
